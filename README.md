@@ -4,7 +4,7 @@
 
 We design and build websites, mobile apps, admin panels and custom software around each client's needs — from the first conversation through launch.
 
-[Start a project](mailto:duodstudios@gmail.com) · [Explore PACE](https://pacerunner.tech/)
+[Start a project](mailto:duodstudios@gmail.com) 
 
 ## What we do
 
