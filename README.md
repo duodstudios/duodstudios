@@ -14,12 +14,6 @@ We design and build websites, mobile apps, admin panels and custom software arou
 | Interactive prototypes and motion systems | Android and mobile products |
 | Design systems and product direction | Backend APIs, admin panels and custom software |
 
-## Selected work
-
-**PACE** — A GPS-powered running and territory-tracking product. [Explore PACE](https://pacerunner.tech/)
-
-**CodePolarity** — A web-based coding and learning experience built around practical tools for developers.
-
 ## How we work
 
 Discover → Design → Build → Deliver
